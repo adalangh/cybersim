@@ -1,7 +1,7 @@
 
   # CyberSim
 
-  This is a code bundle for CyberSim. The original project is available at https://www.figma.com/design/GTYpPXjtWSYwh4Hv2PdGOP/CyberSim.
+  This is a code bundle for CyberSim. The original project is available at https://cybersim.figma.site
 
   ## Running the code
 
